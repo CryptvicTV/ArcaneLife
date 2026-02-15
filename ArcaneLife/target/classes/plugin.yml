@@ -1,0 +1,10 @@
+name: ArcaneLife
+version: '1.0.0'
+main: com.lagdevelopment.arcanelife.ArcaneLife
+api-version: '1.21.1'
+authors: [LagDevelopment]
+
+commands:
+  arcane:
+    description: Main command for ArcaneLife
+    usage: /arcane lives|powers distribute
